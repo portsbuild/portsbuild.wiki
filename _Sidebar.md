@@ -7,3 +7,7 @@ Installation Guide
  * DirectAdmin Installation
   * Pre-Installation Tasks
   * Post-Installation Tasks
+
+System Security Guide
+
+Performance Tuning Guide
