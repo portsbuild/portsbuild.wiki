@@ -52,6 +52,7 @@
 10. Install DirectAdmin: (move this step)
 
 	`# wget setup.sh`
+
 	`# ./setup.sh <client_id> <license_id> server01.example.com vmx0`
 
 (move these steps)
