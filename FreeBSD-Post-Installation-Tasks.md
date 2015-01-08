@@ -2,9 +2,8 @@
 
  NOTE for FreeBSD 10.0: Update /etc/freebsd-update.conf before updating! Change 'world' to 'world/base' to exclude 'lib32'. This was a bug in freebsd-update when 10.1 was released.
 
-	# freebsd-update fetch
-
-	# freebsd-update install
+	 # freebsd-update fetch
+	 # freebsd-update install
 
  Reboot and re-run freebsd-update install (if prompted).
 
