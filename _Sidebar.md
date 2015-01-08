@@ -6,6 +6,7 @@ Installation Guide
   * Post-Installation Tasks
  * DirectAdmin Installation
   * Pre-Installation Tasks
+  * Required Symlinks
   * Post-Installation Tasks
 
 Services Overview
@@ -17,7 +18,8 @@ Services Overview
  * ClamAV
  * SpamAssassin
   * Razor2, Pyzor, DCC
-
+ * Pure-ftpd
+ * 
 System Security Guide
 
 Performance Tuning Guide
