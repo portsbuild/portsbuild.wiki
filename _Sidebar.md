@@ -1,7 +1,7 @@
 Installation Guide
  * Overview
  * Requirements
- * FreeBSD Installation
+ * [FreeBSD Installation](https://github.com/portsbuild/portsbuild/wiki/FreeBSD-Installation)
   * Pre-Installation Tasks
   * Post-Installation Tasks
  * DirectAdmin Installation
