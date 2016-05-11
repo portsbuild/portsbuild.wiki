@@ -1,7 +1,5 @@
 1. Update FreeBSD via freebsd-update:
 
- NOTE for FreeBSD 10.0: Update /etc/freebsd-update.conf before updating! Change 'world' to 'world/base' to exclude 'lib32'. This was a bug in freebsd-update when 10.1 was released.
-
      `# freebsd-update fetch`
 
      `# freebsd-update install`
@@ -30,9 +28,9 @@
 
  The system will then bootstrap the latest version of pkg for you.
 
-6. Install Perl 5.18:
+6. Install Perl 5.20:
 
-	`# pkg install lang/perl5.18`
+	`# pkg install lang/perl5.20`
 
 7. Optional: Install FreeBSD compatibility binaries (required for Vmware Tools installation):
 
